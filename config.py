@@ -24,8 +24,10 @@ for d in [DATA_DIR, OUTPUT_DIR, TEMPLATES_DIR]:
 # ─── Fichiers de sortie ────────────────────────────────────
 LEADS_SIRENE_CSV = DATA_DIR / "leads_sirene.csv"
 LEADS_ENRICHED_CSV = DATA_DIR / "leads_enriched.csv"
+LEADS_CIBLES_CSV = DATA_DIR / "leads_cibles.csv"
 LEADS_ROUTED_CSV = DATA_DIR / "leads_routed.csv"
 LEADS_FINAL_CSV = OUTPUT_DIR / "leads_final.csv"
+DIAGNOSTIC_CACHE_JSON = DATA_DIR / "diagnostic_cache.json"
 
 # ─── API SIRENE (data.gouv.fr / INSEE) ─────────────────────
 # L'API Recherche Entreprises est gratuite et sans clé
